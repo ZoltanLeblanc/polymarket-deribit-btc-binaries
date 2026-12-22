@@ -1,0 +1,40 @@
+# donnees et resultats (prix et derives : ne pas publier)
+donnees/
+*.csv
+*.parquet
+*.tmp
+
+# secrets
+.env*
+*token*
+*jeton*
+*secret*
+*credential*
+cle_*
+cle.*
+clé*
+*api_key*
+*apikey*
+*password*
+*mdp*
+id_rsa*
+*.key
+*.pem
+
+# fichiers generes / personnels
+__pycache__/
+.ipynb_checkpoints/
+venv/
+env/
+.idea/
+CLAUDE.md
+.venv/
+env/
+.idea/
+CLAUDE.md
+.claude/
+.pytest_cache/
+.vscode/
+_a_supprimer/
+*.docx
+*.xlsx
